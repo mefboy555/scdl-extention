@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <title>SCDL</title>
+  <link rel="stylesheet" href="popup.css" />
+  <body>
+    <header>
+      <svg viewBox="0 0 32 28" aria-hidden="true">
+        <path d="M2 12v4m5-9v14m5-18v22m5-16v10m5-14v18m5-12v6" />
+      </svg>
+      SCDL
+      <button id="close" aria-label="Закрыть">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6" /></svg>
+      </button>
+    </header>
+    <main>
+      <div class="sleeve">
+        <div id="art"></div>
+        <button id="go">
+          <canvas aria-hidden="true"></canvas>
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"
+            />
+          </svg>
+          <span>Открыть SoundCloud</span>
+        </button>
+      </div>
+      <h1 dir="auto">Откройте трек</h1>
+      <p id="artist" dir="auto">на SoundCloud</p>
+      <p id="status" role="status">Подойдут также профиль и плейлист</p>
+    </main>
+    <script src="glass.js"></script>
+    <script src="page.js"></script>
+    <script src="api.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
